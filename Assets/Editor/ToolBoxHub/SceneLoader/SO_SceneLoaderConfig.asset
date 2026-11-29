@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ba0f5b5af5491042bd8b6a0ed4ebd8d, type: 3}
+  m_Name: SO_SceneLoaderConfig
+  m_EditorClassIdentifier: 
+  _entries:
+  - displayName: Scene_MainMenu
+    scene: {fileID: 102900000, guid: dc75be077fc1c644cbb3464658b53bb8, type: 3}

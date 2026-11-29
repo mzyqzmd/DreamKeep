@@ -31,6 +31,13 @@
       "dependencies": {},
       "hash": "b11d62b28c5fcbe242988f9f8d451deb925cf23b"
     },
+    "com.mzyqzmd.editor": {
+      "version": "https://github.com/mzyqzmd/ToolBoxHub.git#main",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "949bd5a9dac52a8eabd5389e4f699a4f5414d254"
+    },
     "com.unity.2d.animation": {
       "version": "9.2.0",
       "depth": 1,
