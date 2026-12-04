@@ -36,7 +36,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "949bd5a9dac52a8eabd5389e4f699a4f5414d254"
+      "hash": "e36ab58431624524f53c4da44ee9358a83b57247"
     },
     "com.unity.2d.animation": {
       "version": "9.2.0",

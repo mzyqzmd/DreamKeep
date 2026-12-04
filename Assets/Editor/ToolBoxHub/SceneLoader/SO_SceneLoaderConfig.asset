@@ -15,3 +15,18 @@ MonoBehaviour:
   _entries:
   - displayName: Scene_MainMenu
     scene: {fileID: 102900000, guid: dc75be077fc1c644cbb3464658b53bb8, type: 3}
+  - displayName: Scene_Ancient
+    scene: {fileID: 102900000, guid: 705f39a52e5a3de498b560c2c524f6a6, type: 3}
+  - displayName: Scene_Battle
+    scene: {fileID: 102900000, guid: 2cda990e2423bbf4892e6590ba056729, type: 3}
+  - displayName: Scene_Chest
+    scene: {fileID: 102900000, guid: ea234c9bee1c24f49a648af43915de63, type: 3}
+  - displayName: Scene_Event
+    scene: {fileID: 102900000, guid: 028c73ff142ae7c42b250f4427e7e533, type: 3}
+  - displayName: Scene_Rest
+    scene: {fileID: 102900000, guid: 9c234a6d5408f4842933cdfa220a8b3e, type: 3}
+  - displayName: Scene_Run
+    scene: {fileID: 102900000, guid: 41678f2be4d2bde4988abcb72d13a14b, type: 3}
+  - displayName: Scene_Shop
+    scene: {fileID: 102900000, guid: da0ec9140a752fd46b18e3cef950d536, type: 3}
+  _buildScenesSeeded: 1
